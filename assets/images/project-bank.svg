@@ -1,0 +1,20 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="36" fill="#0B1220"/>
+  <rect x="70" y="70" width="1060" height="660" rx="34" fill="url(#g2)"/>
+  <rect x="130" y="140" width="940" height="86" rx="24" fill="#0F172A" fill-opacity="0.72"/>
+  <path d="M240 340L600 180L960 340V390H900V560H980V620H220V560H300V390H240V340Z" fill="#3B82F6" fill-opacity="0.22" stroke="#60A5FA" stroke-width="10"/>
+  <rect x="360" y="390" width="60" height="170" rx="20" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="500" y="390" width="60" height="170" rx="20" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="640" y="390" width="60" height="170" rx="20" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="780" y="390" width="60" height="170" rx="20" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="230" y="655" width="280" height="22" rx="11" fill="#F8FAFC" fill-opacity="0.9"/>
+  <rect x="530" y="655" width="300" height="18" rx="9" fill="#94A3B8" fill-opacity="0.8"/>
+  <circle cx="935" cy="180" r="44" fill="#22C55E" fill-opacity="0.2"/>
+  <text x="132" y="190" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="700">Bank Management System</text>
+  <defs>
+    <linearGradient id="g2" x1="70" y1="70" x2="1130" y2="730" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+</svg>

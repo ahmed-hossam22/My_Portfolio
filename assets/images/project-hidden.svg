@@ -1,0 +1,17 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="36" fill="#08101F"/>
+  <rect x="80" y="80" width="1040" height="640" rx="34" fill="url(#g3)"/>
+  <circle cx="600" cy="360" r="170" fill="#3B82F6" fill-opacity="0.15"/>
+  <circle cx="600" cy="360" r="110" fill="#22C55E" fill-opacity="0.12" stroke="#60A5FA" stroke-width="8" stroke-dasharray="18 14"/>
+  <text x="555" y="387" fill="#F8FAFC" font-family="Poppins, Arial, sans-serif" font-size="96" font-weight="700">?</text>
+  <rect x="210" y="560" width="280" height="22" rx="11" fill="#F8FAFC" fill-opacity="0.9"/>
+  <rect x="210" y="606" width="200" height="18" rx="9" fill="#94A3B8" fill-opacity="0.8"/>
+  <rect x="740" y="550" width="210" height="58" rx="29" fill="#3B82F6" fill-opacity="0.2" stroke="#60A5FA"/>
+  <text x="130" y="176" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="50" font-weight="700">Hidden Number Game</text>
+  <defs>
+    <linearGradient id="g3" x1="80" y1="80" x2="1120" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+</svg>

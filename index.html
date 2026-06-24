@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmed Hossam | Back-End .NET Developer</title>
+    <meta
+      name="description"
+      content="Ahmed Hossam is a Back-End .NET Developer building scalable web applications with ASP.NET Core, SQL Server, Entity Framework Core, and clean architecture principles."
+    />
+    <meta
+      name="keywords"
+      content="Ahmed Hossam, .NET Developer, Back-End Developer, ASP.NET Core, SQL Server, Entity Framework Core, Cairo, Egypt"
+    />
+    <meta name="author" content="Ahmed Hossam" />
+    <meta name="theme-color" content="#0F172A" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ahmed Hossam | Back-End .NET Developer" />
+    <meta
+      property="og:description"
+      content="Premium personal portfolio for Ahmed Hossam, a Back-End .NET Developer focused on scalable software solutions."
+    />
+    <meta property="og:image" content="assets/images/profile.jpg" />
+    <meta property="og:site_name" content="Ahmed Hossam Portfolio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ahmed Hossam | Back-End .NET Developer" />
+    <meta
+      name="twitter:description"
+      content="Premium personal portfolio for Ahmed Hossam, a Back-End .NET Developer focused on scalable software solutions."
+    />
+    <meta name="twitter:image" content="assets/images/profile.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="site-header" id="home">
+      <nav class="navbar container" aria-label="Main Navigation">
+        <a class="brand" href="#home" aria-label="Ahmed Hossam Home">
+          <span class="brand-mark">AH</span>
+          <span class="brand-text">Ahmed Hossam</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Toggle light mode"
+          >
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="hero-bg"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <div class="hero-kicker">
+              <span class="status-dot"></span>
+              Available for junior .NET roles and internships
+            </div>
+            <h1>
+              Ahmed Hossam
+              <span>Back-End .NET Developer</span>
+            </h1>
+            <p class="hero-lead">
+              Building scalable web applications with ASP.NET Core, SQL Server,
+              Entity Framework Core and Clean Architecture principles.
+            </p>
+            <p class="typewriter-line">
+              <span class="typewriter-static">Focused on</span>
+              <span class="typewriter" id="typewriter"></span>
+            </p>
+
+            <div class="hero-actions">
+              <a href="assets/files/Ahmedhossam .net cv .pdf" class="btn btn-primary" download>
+                <i class="fa-solid fa-download"></i>
+                Download CV
+              </a>
+              <a href="#contact" class="btn btn-secondary">
+                <i class="fa-regular fa-paper-plane"></i>
+                Contact Me
+              </a>
+            </div>
+
+            <div class="hero-meta">
+              <div>
+                <span class="meta-label">Location</span>
+                <strong>Cairo, Egypt</strong>
+              </div>
+              <div>
+                <span class="meta-label">Specialty</span>
+                <strong>Back-End & Web APIs</strong>
+              </div>
+              <div>
+                <span class="meta-label">Mindset</span>
+                <strong>Clean, Efficient, Scalable</strong>
+              </div>
+            </div>
+
+            <div class="social-links" aria-label="Social links">
+              <a href="https://github.com/ahmed-hossam22" target="_blank" rel="noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com/in/ahmedhossam10" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:ahmed.hossam10111@gmail.com" aria-label="Email Ahmed">
+                <i class="fa-regular fa-envelope"></i>
+              </a>
+              <a href="tel:+201050872760" aria-label="Call Ahmed">
+                <i class="fa-solid fa-phone"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal reveal-delay">
+            <div class="hero-photo-card glass-card">
+              <div class="photo-glow"></div>
+              <img
+                src="assets/images/profile.jpg"
+                alt="Ahmed Hossam portrait"
+                class="profile-image"
+                loading="eager"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">About Me</span>
+            <h2>Building software with clarity, structure, and intent.</h2>
+            <p>
+              Junior .NET Developer with a strong foundation in ASP.NET, SQL
+              Server, and OOP, interested in building data-driven web
+              applications, analyzing business requirements, and delivering
+              clean, efficient, and scalable solutions through continuous
+              learning and teamwork.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <article class="glass-card about-story reveal">
+              <h3>Professional Summary</h3>
+              <p>
+                Ahmed is a future-focused software engineer shaping his path in
+                back-end development through practical training, real projects,
+                and a disciplined engineering mindset. His work centers on clean
+                APIs, maintainable architecture, efficient data access, and
+                collaborative delivery.
+              </p>
+              <blockquote>
+                “Turning ideas into scalable and maintainable software
+                solutions.”
+              </blockquote>
+            </article>
+
+            <div class="about-stats reveal reveal-delay">
+              <div class="stat-card glass-card">
+                <strong class="counter" data-target="2023">0</strong>
+                <span>Academic Journey Started</span>
+              </div>
+              <div class="stat-card glass-card">
+                <strong>Excellent</strong>
+                <span>Academic Performance</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="education">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Education</span>
+            <h2>Information Systems student with excellent academic standing.</h2>
+          </div>
+
+          <div class="timeline-card glass-card reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2023 — Present</span>
+              <h3>Bachelor’s Degree in Computer Science</h3>
+              <p>Faculty of Computers &amp; Information — Menofia University</p>
+              <ul class="detail-list">
+                <li>Information Systems Department</li>
+                <li>Grade: Excellent</li>
+                <li>Focused on structured problem solving and technical growth</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Experience</span>
+            <h2>Hands-on training shaped by real backend workflows.</h2>
+          </div>
+
+          <div class="experience-grid reveal">
+            <article class="experience-card glass-card featured-border">
+              <div class="experience-head">
+                <div>
+                  <span class="pill pill-accent">DEPI Internship</span>
+                  <h3>Back-End .NET Developer</h3>
+                  <p>Digital Egypt Pioneers Initiative (DEPI) — Hybrid</p>
+                </div>
+                <span class="experience-date">Jun 2025 — Dec 2025</span>
+              </div>
+              <p class="experience-summary">
+                Practical .NET training focused on modern Microsoft technologies,
+                RESTful API development, teamwork, and Agile delivery.
+              </p>
+              <div class="chip-group">
+                <span>RESTful APIs</span>
+                <span>ASP.NET Core Web API</span>
+                <span>MVC</span>
+                <span>EF Core</span>
+                <span>LINQ</span>
+                <span>SQL Server</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Agile</span>
+                <span>Team Collaboration</span>
+              </div>
+              <ul class="feature-list">
+                <li>Designed and developed RESTful APIs using ASP.NET Core Web API with MVC.</li>
+                <li>Implemented efficient data access using SQL Server, Entity Framework, and LINQ.</li>
+                <li>Used Git and GitHub for version control while applying unit testing best practices.</li>
+                <li>Delivered the MyUni Hub capstone project through effective team collaboration.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Skills</span>
+            <h2>A balanced toolkit across backend engineering and practical delivery.</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="glass-card skill-panel reveal">
+              <h3>Languages &amp; Frameworks</h3>
+              <div class="skill-badges">
+                <span>C#</span>
+                <span>ASP.NET Core</span>
+                <span>ASP.NET MVC</span>
+                <span>ASP.NET Web API</span>
+              </div>
+              <div class="progress-list">
+                <div><label>C#</label><div class="progress"><span style="width: 90%"></span></div></div>
+                <div><label>ASP.NET Core</label><div class="progress"><span style="width: 88%"></span></div></div>
+                <div><label>Web API</label><div class="progress"><span style="width: 84%"></span></div></div>
+              </div>
+            </article>
+
+            <article class="glass-card skill-panel reveal reveal-delay">
+              <h3>Architecture &amp; Concepts</h3>
+              <div class="skill-badges">
+                <span>OOP</span>
+                <span>Design Patterns</span>
+                <span>Clean Architecture</span>
+                <span>Data Structures</span>
+                <span>RESTful APIs</span>
+              </div>
+              <p>
+                Engineering with maintainability in mind through modular design,
+                clear separation of concerns, and scalable logic.
+              </p>
+            </article>
+
+            <article class="glass-card skill-panel reveal">
+              <h3>Databases</h3>
+              <div class="skill-badges">
+                <span>SQL Server</span>
+                <span>Entity Framework Core</span>
+                <span>LINQ</span>
+              </div>
+              <div class="progress-list">
+                <div><label>SQL Server</label><div class="progress"><span style="width: 86%"></span></div></div>
+                <div><label>EF Core</label><div class="progress"><span style="width: 85%"></span></div></div>
+              </div>
+            </article>
+
+            <article class="glass-card skill-panel reveal reveal-delay">
+              <h3>Tools</h3>
+              <div class="skill-badges">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Postman</span>
+                <span>JSON</span>
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+              <p>
+                Comfortable building interfaces that support backend products and
+                testing endpoints with clear development workflows.
+              </p>
+            </article>
+
+            <article class="glass-card skill-panel reveal">
+              <h3>Soft Skills</h3>
+              <div class="skill-badges">
+                <span>Leadership</span>
+                <span>Communication</span>
+                <span>Problem Solving</span>
+                <span>Teamwork</span>
+                <span>Time Management</span>
+              </div>
+              <p>
+                Driven by ownership, clarity, and the ability to collaborate in
+                structured teams while learning fast.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="tech-stack">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Tech Stack</span>
+            <h2>Core technologies behind Ahmed’s workflow.</h2>
+          </div>
+
+          <div class="tech-grid reveal">
+            <div class="tech-item glass-card"><i class="fa-solid fa-code"></i><span>ASP.NET Core</span></div>
+            <div class="tech-item glass-card"><i class="fa-solid fa-hashtag"></i><span>C#</span></div>
+            <div class="tech-item glass-card"><i class="fa-solid fa-database"></i><span>SQL Server</span></div>
+            <div class="tech-item glass-card"><i class="fa-solid fa-layer-group"></i><span>EF Core</span></div>
+            <div class="tech-item glass-card"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
+            <div class="tech-item glass-card"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
+            <div class="tech-item glass-card"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+            <div class="tech-item glass-card"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+            <div class="tech-item glass-card"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+            <div class="tech-item glass-card"><i class="fa-solid fa-vial-circle-check"></i><span>Postman</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Projects</span>
+            <h2>Selected work blending backend logic and practical product thinking.</h2>
+          </div>
+
+          <div class="projects-toolbar reveal">
+            <div class="filter-group" role="tablist" aria-label="Project filters">
+              <button class="filter-btn active" data-filter="all" type="button">All</button>
+              <button class="filter-btn" data-filter="dotnet" type="button">.NET</button>
+              <button class="filter-btn" data-filter="front-end" type="button">Front-End</button>
+              <button class="filter-btn" data-filter="games" type="button">Games</button>
+            </div>
+            <label class="search-box" aria-label="Search projects">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="search" id="projectSearch" placeholder="Search project or technology" />
+            </label>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid">
+            <article class="project-card project-featured glass-card reveal" data-category="dotnet" data-search="myuni hub asp.net core mvc ef core sql server identity html css javascript university platform admin dashboard">
+              <div class="project-media">
+                <img src="assets/images/project-myuni.svg" alt="MyUni Hub project preview" loading="lazy" />
+                <span class="featured-badge">Featured</span>
+              </div>
+              <div class="project-body">
+                <div class="project-title-row">
+                  <div>
+                    <h3>MyUni Hub</h3>
+                    <p>University platform centralizing academic services.</p>
+                  </div>
+                </div>
+                <div class="chip-group">
+                  <span>Authentication</span>
+                  <span>Authorization</span>
+                  <span>Announcements</span>
+                  <span>Courses</span>
+                  <span>Materials</span>
+                  <span>Lost &amp; Found</span>
+                  <span>Jobs</span>
+                  <span>Agenda</span>
+                  <span>Admin Dashboard</span>
+                </div>
+                <div class="tech-tags">
+                  <span>ASP.NET Core MVC</span>
+                  <span>EF Core</span>
+                  <span>SQL Server</span>
+                  <span>Identity</span>
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-inline" href="https://github.com/abdo-amr10/Graduation-Project-DEPI" target="_blank" rel="noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                  </a>
+                  <button
+                    class="btn btn-inline btn-ghost modal-trigger"
+                    type="button"
+                    data-title="MyUni Hub"
+                    data-description="A centralized university platform with role-based access, service modules, and an admin dashboard for academic workflows."
+                    data-features="Authentication, Authorization, Announcements, Courses, Materials, Lost & Found, Jobs, Agenda, Admin Dashboard"
+                    data-tech="ASP.NET Core MVC, EF Core, SQL Server, Identity, HTML, CSS, JavaScript"
+                    data-link="https://github.com/abdo-amr10/Graduation-Project-DEPI"
+                  >
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card reveal" data-category="dotnet" data-search="bank management system c# oop console customer account savings current transactions deposits withdrawals transfers">
+              <div class="project-media">
+                <img src="assets/images/project-bank.svg" alt="Bank Management System project preview" loading="lazy" />
+              </div>
+              <div class="project-body">
+                <h3>Bank Management System</h3>
+                <p>Console-based banking system using C# and OOP.</p>
+                <div class="chip-group compact">
+                  <span>Customer Management</span>
+                  <span>Account Management</span>
+                  <span>Savings Accounts</span>
+                  <span>Current Accounts</span>
+                  <span>Transactions</span>
+                  <span>Transfers</span>
+                </div>
+                <div class="tech-tags">
+                  <span>C#</span>
+                  <span>OOP</span>
+                  <span>Console App</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-inline" href="https://github.com/ahmed-hossam22/DEPI_R3_TASKS/tree/Project-Bank" target="_blank" rel="noreferrer">GitHub</a>
+                  <button class="btn btn-inline btn-ghost modal-trigger" type="button" data-title="Bank Management System" data-description="A console-based banking application focused on object-oriented design and account operations." data-features="Customer Management, Account Management, Savings Accounts, Current Accounts, Transactions, Deposits, Withdrawals, Transfers" data-tech="C#, OOP, Console Programming" data-link="https://github.com/ahmed-hossam22/DEPI_R3_TASKS/tree/Project-Bank">View Details</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card reveal" data-category="games" data-search="hidden number game javascript html css guessing game front-end interactivity">
+              <div class="project-media">
+                <img src="assets/images/project-hidden.svg" alt="Hidden Number Game project preview" loading="lazy" />
+              </div>
+              <div class="project-body">
+                <h3>Hidden Number Game</h3>
+                <p>Interactive guessing game built with front-end fundamentals.</p>
+                <div class="tech-tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-inline" href="https://github.com/ahmed-hossam22/SecondGame-Guess-Number" target="_blank" rel="noreferrer">GitHub</a>
+                  <button class="btn btn-inline btn-ghost modal-trigger" type="button" data-title="Hidden Number Game" data-description="A browser-based number guessing game with user feedback and dynamic interactivity." data-features="Number Guessing, Dynamic UI, User Feedback, Front-End Logic" data-tech="HTML, CSS, JavaScript" data-link="https://github.com/ahmed-hossam22/SecondGame-Guess-Number">View Details</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card reveal" data-category="games" data-search="guess my number javascript html css browser game dynamic ui input handling">
+              <div class="project-media">
+                <img src="assets/images/project-guess.svg" alt="Guess My Number project preview" loading="lazy" />
+              </div>
+              <div class="project-body">
+                <h3>Guess My Number</h3>
+                <p>Browser game featuring dynamic UI updates and real-time input handling.</p>
+                <div class="tech-tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-inline" href="https://github.com/ahmed-hossam22/FirstGame-Guess-my-number" target="_blank" rel="noreferrer">GitHub</a>
+                  <button class="btn btn-inline btn-ghost modal-trigger" type="button" data-title="Guess My Number" data-description="An interactive browser game focused on real-time input handling and responsive UI behavior." data-features="Real-Time Input, Dynamic UI Updates, Browser Gameplay" data-tech="HTML, CSS, JavaScript" data-link="https://github.com/ahmed-hossam22/FirstGame-Guess-my-number">View Details</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card reveal" data-category="front-end" data-search="mealify html css javascript restaurant website front-end">
+              <div class="project-media">
+                <img src="assets/images/project-mealify.svg" alt="Mealify project preview" loading="lazy" />
+              </div>
+              <div class="project-body">
+                <h3>Mealify</h3>
+                <p>Front-end website project focused on structured layouts and polished UI presentation.</p>
+                <div class="tech-tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-inline" href="https://github.com/ahmed-hossam22/Web-page-1-Mealfiy" target="_blank" rel="noreferrer">GitHub</a>
+                  <button class="btn btn-inline btn-ghost modal-trigger" type="button" data-title="Mealify" data-description="A front-end web page project built to practice layout structure, styling, and interactive presentation." data-features="Landing Page, UI Layout, Structured Sections, Responsive Styling" data-tech="HTML, CSS, JavaScript" data-link="https://github.com/ahmed-hossam22/Web-page-1-Mealfiy">View Details</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card reveal" data-category="front-end" data-search="fokir html css javascript portfolio template front-end">
+              <div class="project-media">
+                <img src="assets/images/project-fokir.svg" alt="Fokir project preview" loading="lazy" />
+              </div>
+              <div class="project-body">
+                <h3>Fokir</h3>
+                <p>Front-end website project exploring spacing, typography, and clean section composition.</p>
+                <div class="tech-tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-inline" href="https://github.com/ahmed-hossam22/Web-page-2-Fokir" target="_blank" rel="noreferrer">GitHub</a>
+                  <button class="btn btn-inline btn-ghost modal-trigger" type="button" data-title="Fokir" data-description="A front-end project emphasizing component layout, clean typography, and UI structure." data-features="Responsive Sections, Typography, Interface Layout, Styling Practice" data-tech="HTML, CSS, JavaScript" data-link="https://github.com/ahmed-hossam22/Web-page-2-Fokir">View Details</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="achievements">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Achievements</span>
+            <h2>Signals of ownership, consistency, and growth.</h2>
+          </div>
+
+          <div class="cards-four reveal">
+            <article class="glass-card mini-card"><h3>DEPI Trainee</h3><p>Practical .NET training with modern Microsoft technologies and Agile delivery.</p></article>
+            <article class="glass-card mini-card"><h3>Student Leader</h3><p>Supporting peers, organizing academic sessions, and promoting collaborative learning.</p></article>
+            <article class="glass-card mini-card"><h3>Excellent Academic Performance</h3><p>Computer Science student in the Information Systems Department with an excellent grade.</p></article>
+            <article class="glass-card mini-card"><h3>Graduation Project Contributor</h3><p>Delivered MyUni Hub through team collaboration, backend implementation, and structured development.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="learning">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Currently Learning</span>
+            <h2>Focused on sharpening architecture, APIs, and scalable backend thinking.</h2>
+          </div>
+
+          <div class="roadmap-grid reveal">
+            <article class="glass-card roadmap-card"><span>01</span><h3>Clean Architecture</h3><p>Structuring applications for maintainability and long-term scalability.</p></article>
+            <article class="glass-card roadmap-card"><span>02</span><h3>Advanced ASP.NET Core</h3><p>Deepening practical backend patterns for modern Microsoft stacks.</p></article>
+            <article class="glass-card roadmap-card"><span>03</span><h3>Software Design Patterns</h3><p>Strengthening structured decision-making across application layers.</p></article>
+            <article class="glass-card roadmap-card"><span>04</span><h3>Web APIs</h3><p>Improving API design, performance, testing, and clean endpoint architecture.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="why-hire-me">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Why Hire Me</span>
+            <h2>Ready to contribute with discipline, clarity, and backend passion.</h2>
+          </div>
+
+          <div class="cards-four reveal">
+            <article class="glass-card mini-card"><h3>Strong Problem Solving</h3><p>Approaches tasks analytically and breaks complex requirements into clean solutions.</p></article>
+            <article class="glass-card mini-card"><h3>Clean Maintainable Code</h3><p>Values organized logic, reusable patterns, and scalable implementation decisions.</p></article>
+            <article class="glass-card mini-card"><h3>Fast Learner</h3><p>Continuously improving through practical training, teamwork, and hands-on projects.</p></article>
+            <article class="glass-card mini-card"><h3>Team Collaboration</h3><p>Experienced in collaborative delivery through DEPI and leadership responsibilities.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="journey">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Timeline</span>
+            <h2>A growing journey through leadership, training, and delivery.</h2>
+          </div>
+
+          <div class="vertical-timeline reveal">
+            <article class="timeline-item glass-card">
+              <span class="timeline-date">Feb 2024 — Present</span>
+              <h3>Student Leader</h3>
+              <p>Organizing peer support sessions, collaborative learning, and faculty engagement initiatives.</p>
+            </article>
+            <article class="timeline-item glass-card">
+              <span class="timeline-date">Jun 2025 — Dec 2025</span>
+              <h3>DEPI Internship</h3>
+              <p>Focused on API design, EF Core workflows, version control, and practical backend delivery.</p>
+            </article>
+            <article class="timeline-item glass-card">
+              <span class="timeline-date">2025</span>
+              <h3>MyUni Hub Graduation Project</h3>
+              <p>Contributed to a university platform centralizing academic services with role-based access.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <div class="section-heading left-align">
+              <span class="section-kicker">Contact</span>
+              <h2>Let’s build something reliable, useful, and well engineered.</h2>
+              <p>
+                Ahmed is open to internship opportunities, junior .NET roles,
+                freelance collaboration, and backend-focused project work.
+              </p>
+            </div>
+
+            <div class="contact-info glass-card">
+              <a href="mailto:ahmed.hossam10111@gmail.com">
+                <i class="fa-regular fa-envelope"></i>
+                <span>ahmed.hossam10111@gmail.com</span>
+              </a>
+              <a href="tel:+201050872760">
+                <i class="fa-solid fa-phone"></i>
+                <span>+20 105 087 2760</span>
+              </a>
+              <div>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Cairo, Egypt</span>
+              </div>
+              <a href="https://linkedin.com/in/ahmedhossam10" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-linkedin-in"></i>
+                <span>linkedin.com/in/ahmedhossam10</span>
+              </a>
+              <a href="https://github.com/ahmed-hossam22" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-github"></i>
+                <span>github.com/ahmed-hossam22</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal reveal-delay" id="contactForm" novalidate>
+            <div class="form-row">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" placeholder="Your email" required />
+              </label>
+            </div>
+            <label>
+              <span>Subject</span>
+              <input type="text" name="subject" placeholder="Project or opportunity" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="6" placeholder="Tell Ahmed about your opportunity" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">
+              <i class="fa-regular fa-paper-plane"></i>
+              Send Message
+            </button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Designed &amp; Developed by Ahmed Hossam</p>
+        <p>&copy; <span id="year"></span> All rights reserved.</p>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+      <div class="modal-overlay" id="modalOverlay"></div>
+      <div class="modal-panel glass-card" role="document">
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <span class="pill">Project Details</span>
+        <h3 id="modalTitle">Project Title</h3>
+        <p id="modalDescription"></p>
+        <div class="modal-section">
+          <h4>Key Features</h4>
+          <div class="chip-group" id="modalFeatures"></div>
+        </div>
+        <div class="modal-section">
+          <h4>Tech Stack</h4>
+          <div class="tech-tags" id="modalTech"></div>
+        </div>
+        <a id="modalLink" class="btn btn-primary" href="#" target="_blank" rel="noreferrer">Open GitHub</a>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="36" fill="#08101F"/>
+  <rect x="88" y="88" width="1024" height="624" rx="34" fill="url(#g4)"/>
+  <rect x="182" y="160" width="836" height="92" rx="26" fill="#0F172A" fill-opacity="0.72"/>
+  <rect x="220" y="305" width="320" height="220" rx="30" fill="#3B82F6" fill-opacity="0.18"/>
+  <rect x="570" y="305" width="250" height="220" rx="30" fill="#0F172A" fill-opacity="0.62"/>
+  <rect x="850" y="305" width="130" height="220" rx="30" fill="#22C55E" fill-opacity="0.18"/>
+  <rect x="220" y="560" width="300" height="20" rx="10" fill="#F8FAFC" fill-opacity="0.88"/>
+  <rect x="220" y="598" width="190" height="18" rx="9" fill="#94A3B8" fill-opacity="0.8"/>
+  <text x="220" y="218" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="700">Guess My Number</text>
+  <text x="322" y="434" fill="#F8FAFC" font-family="Poppins, Arial, sans-serif" font-size="92" font-weight="700">17</text>
+  <defs>
+    <linearGradient id="g4" x1="88" y1="88" x2="1112" y2="712" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+</svg>
